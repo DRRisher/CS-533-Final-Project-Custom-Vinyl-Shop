@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_vinyl_gradient"
+    android:gravity="center_horizontal"
+    android:padding="32dp">
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/registrationTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Join the Club"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Start collecting your favorite records today."
+        android:textColor="#B3FFFFFF"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Username Field -->
+    <EditText
+        android:id="@+id/regUsernameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:textColorHint="#99FFFFFF"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edittext_glass"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"/>
+
+    <!-- Email Field -->
+    <EditText
+        android:id="@+id/regEmailEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:textColorHint="#99FFFFFF"
+        android:layout_marginBottom="16dp"
+        android:inputType="textEmailAddress"
+        android:background="@drawable/edittext_glass"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"/>
+
+    <!-- Password Field -->
+    <EditText
+        android:id="@+id/regPasswordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:textColorHint="#99FFFFFF"
+        android:layout_marginBottom="16dp"
+        android:inputType="textPassword"
+        android:background="@drawable/edittext_glass"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"/>
+
+    <!-- Confirm Password Field -->
+    <EditText
+        android:id="@+id/regConfirmPasswordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Confirm Password"
+        android:textColorHint="#99FFFFFF"
+        android:layout_marginBottom="40dp"
+        android:inputType="textPassword"
+        android:background="@drawable/edittext_glass"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"/>
+
+    <!-- Register Button -->
+    <Button
+        android:id="@+id/registerButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@drawable/button_vibrant"
+        android:text="Register"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+</LinearLayout>
